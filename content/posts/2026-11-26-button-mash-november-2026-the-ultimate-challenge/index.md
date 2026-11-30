@@ -1,6 +1,6 @@
 ---
 title: "Button Mash November 2026: The Ultimate Challenge"
-date: 2026-11-26T00:25:00.000+00:00
+date: 2026-11-30T19:13:00.000+00:00
 draft: true
 authors:
   - yreval
