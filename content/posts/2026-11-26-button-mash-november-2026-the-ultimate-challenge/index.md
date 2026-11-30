@@ -1,7 +1,7 @@
 ---
 title: "Button Mash November 2026: The Ultimate Challenge"
 date: 2026-11-30T19:13:00.000+00:00
-draft: true
+draft: false
 authors:
   - yreval
 featured_image: 20261107_141941.jpg
